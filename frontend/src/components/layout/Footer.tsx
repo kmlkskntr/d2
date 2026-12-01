@@ -66,9 +66,14 @@ export default function Footer() {
       {/* Alt bar */}
       <div className="border-t border-white/10 relative z-10">
         <div className="max-w-7xl mx-auto px-6 md:px-12 py-6 flex flex-col sm:flex-row justify-between items-center gap-4">
-          <span className="font-sans text-[11px] text-white/50 font-light text-center sm:text-left">
-            © {year} {SITE.name}. Tüm hakları saklıdır.
-          </span>
+          <div className="flex flex-col gap-1 text-center sm:text-left">
+            <span className="font-sans text-[11px] text-white/50 font-light">
+              © {year} {SITE.name}. Tüm hakları saklıdır.
+            </span>
+            <span className="font-sans text-[11px] text-white/40 font-light">
+              D2 GRUP MEDİKAL TİCARET LİMİTED ŞİRKETİ – Merkez Mah. Begonvil Sk. Nef 03 … Kağıthane/İstanbul
+            </span>
+          </div>
           <div className="flex items-center gap-3">
             {SITE.instagramAccounts.map((acc) => {
               const cls =
